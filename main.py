@@ -10,6 +10,11 @@ import os
 # The plant pleads not guilty — it frames its death as a resignation,
 # then lists the holiday neglect in escalating order — no water,
 # no light, and a neighbor who showed up only for the Wi-Fi.
+# Keeping the excuse to one sentence forces every clause to earn space.
+# The colon acts like a tiny courtroom door swinging open for evidence.
+# Water and curtains establish neglect without needing a backstory dump.
+# Saving the neighbor for last turns a sad report into a punchline.
+# That final Wi-Fi detail also makes the caretaker look worse than absence.
 ENTRY = (
     "I didn't die, I quit: you went on holiday and left me no water, "
     "closed curtains, and a neighbor who only stopped by to use your Wi-Fi."

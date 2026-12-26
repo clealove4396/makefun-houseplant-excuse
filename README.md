@@ -20,3 +20,15 @@ The final beat turns the supposed caretaker into the real culprit.
 A neighbor who stops by only for the Wi-Fi is a fresh, recognisable betrayal.
 It also lands last, so the laugh arrives at the very end of the sentence.
 Everything stays in one clean sentence, well under the character limit.
+
+### A closer look at the joke mechanics
+
+The resignation framing does the heavy lifting before any evidence appears.
+By saying it quit, the plant claims agency and flips blame onto its owner.
+That lets the rest of the sentence read like a resignation letter in miniature.
+The three grievances then climb from basic survival to social insult.
+Water is the obvious need, darkness is the careless extra, Wi-Fi is the sting.
+Each step also narrows the timeline to one badly planned holiday absence.
+The neighbor detail is funny because it replaces expected kindness with freeloading.
+It suggests visits happened, help was possible, and still nothing was done.
+Ending on that betrayal leaves the owner with no sympathetic defense at all.
